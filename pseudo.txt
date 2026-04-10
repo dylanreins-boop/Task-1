@@ -1,0 +1,34 @@
+﻿Pseudo.txt
+1-
+Prompt user to enter a positive number
+  set largest number to 0
+  if number is larger than 0 prompt to put a positive number until providing 0
+end if number entered is 0
+
+
+2-
+request to input name and store under first_name
+then print name with "Hello world"
+
+
+3-
+have user enter a number
+  store numbers entered.
+  prompt user to end count 0 would need to be entered.
+if 0 entered add all numbers provided
+Then / the sum of all numbers by the quantity of numbers provided
+average will then be provided
+
+
+4-
+prompt user to apply items to list
+request food item
+  adjust food item list to be alphabetical order 
+allow user to select items on list as purchesed or unpurchesed
+  when purchesed remove from list
+  when unpurchesed remain on list
+Read x and y
+Set S= X+Y
+Set A=S/2
+Set P= X*Y
+Write sum of S, A, P
